@@ -2,10 +2,10 @@
 
 A modern-military, low-poly real-time strategy game for one to eight players, alone against the computer or together on a home network. These are test versions.
 
-## Download 0.9.0
+## Download 0.9.1
 
-- [Windows 10 or 11, 64-bit](https://github.com/TreyCarey/relay-rts-releases/releases/download/v0.9.0/Relay-RTS-0.9.0-Windows.zip)
-- [Mac with Apple silicon, macOS 14 or newer](https://github.com/TreyCarey/relay-rts-releases/releases/download/v0.9.0/Relay-RTS-0.9.0-macOS.zip)
+- [Windows 10 or 11, 64-bit](https://github.com/TreyCarey/relay-rts-releases/releases/download/v0.9.1/Relay-RTS-0.9.1-Windows.zip)
+- [Mac with Apple silicon, macOS 14 or newer](https://github.com/TreyCarey/relay-rts-releases/releases/download/v0.9.1/Relay-RTS-0.9.1-macOS.zip)
 
 Other versions are under [Releases](https://github.com/TreyCarey/relay-rts-releases/releases). You need only the ZIP: no account and no other software. Ignore the files called "Source code"; they hold only this page.
 
@@ -33,4 +33,6 @@ New here? Start with **Learn to play**.
 
 ## Updating
 
-Versions up to 0.9.0 ask for an access key on their Updates page. You do not need one: download new versions here.
+From version 0.9.1 the game looks for new versions when it starts. **Updates** in the menu shows them, and **Download and install** puts one in place. No account or key is needed. Settings, saves and recordings stay on your computer.
+
+Versions 0.4.0 to 0.9.0 ask for an access key on that page. You do not need one: download the newest version here once, and later updates work from the menu.
