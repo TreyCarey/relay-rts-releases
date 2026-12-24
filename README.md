@@ -2,10 +2,10 @@
 
 A modern-military, low-poly real-time strategy game for one to eight players, alone against the computer or together at home or over the internet. These are test versions.
 
-## Download 0.16.0
+## Download 0.17.0
 
-- [Windows 10 or 11, 64-bit](https://github.com/TreyCarey/relay-rts-releases/releases/download/v0.16.0/Relay-RTS-0.16.0-Windows.zip)
-- [Mac with Apple silicon, macOS 14 or newer](https://github.com/TreyCarey/relay-rts-releases/releases/download/v0.16.0/Relay-RTS-0.16.0-macOS.zip)
+- [Windows 10 or 11, 64-bit](https://github.com/TreyCarey/relay-rts-releases/releases/download/v0.17.0/Relay-RTS-0.17.0-Windows.zip)
+- [Mac with Apple silicon, macOS 14 or newer](https://github.com/TreyCarey/relay-rts-releases/releases/download/v0.17.0/Relay-RTS-0.17.0-macOS.zip)
 
 Other versions are under [Releases](https://github.com/TreyCarey/relay-rts-releases/releases). You need only the ZIP: no account and no other software. Ignore the files called "Source code"; they hold only this page.
 
